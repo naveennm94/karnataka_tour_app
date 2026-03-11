@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Karnataka Tourism Explorer",
+  title: "Karnataka Tourism",
   description: "Discover the beautiful tourist destinations across Karnataka",
   icons: {
     icon: "/mysore.png",
